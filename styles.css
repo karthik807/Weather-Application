@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(148, 149, 253);
+}
+.crd{
+    width: 91%;
+    max-width: 475%;
+    color: #fff;
+    margin: 100px auto 0;
+    padding: 40px 35px;
+    text-align: center;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #00feba, #58548a);
+}
+.find{
+    width: 10 0%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.find input{
+    border: 0;
+    outline: 0;
+    background: #e8f7f4;
+    padding: 10px 25px;
+    height: 68px;
+    border-radius: 30px;
+    font-size: 20px;
+    margin-right: 16px;
+    flex: 1;
+    color: rgb(85, 90, 89);
+}
+.find button{
+    border: 0;
+    outline: 0;
+    background: #e8f7f4;
+    cursor:pointer;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+}
+.find button img{
+    width: 26px;
+}
+.weather-symbol{
+    width: 160px;
+    margin-top: 30px;
+}
+.weather h1{
+    font-size: 70px;
+    font-weight: 400;
+}
+.weather h2{
+    font-size: 60px;
+    font-weight: 400;
+    margin-top: -10px;
+}
+.info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 300px;
+    margin-top: 40px;
+    font-size: 25px;
+}
+.col{
+    display: flex;
+    align-items: center;
+    text-align:center;
+}
+.col img{
+    width: 60px;
+    margin-right: 30px;
+}
+.humidity, .windy{
+    font-size: 30px;
+    margin-top: -10px;
+}
+.weather{
+    display: none;
+}
+.error{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+    display: none;
+}
+.copyright{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    background: rgb(148, 149, 253);;
+    font-weight: 300;
+    margin-top: 20px;
+}
